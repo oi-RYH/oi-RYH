@@ -1,5 +1,11 @@
 [
   {
+    "name": "Integrated-Campus-Information-System",
+    "description": "2026년 3학년 2학기 네트워크 기말고사 프로젝트",
+    "language": "Python",
+    "pushed_at": "2026-12-02T15:57:22Z"
+  },
+  {
     "name": "oi-RYH.github.io",
     "description": "",
     "language": "HTML",
@@ -10,11 +16,5 @@
     "description": "마인크래프트 서버 플러그인 개발",
     "language": "Python",
     "pushed_at": "2026-11-21T03:05:11Z"
-  },
-  {
-    "name": "knowledge_list",
-    "description": "",
-    "language": "",
-    "pushed_at": "2026-11-12T01:16:28Z"
   }
 ]
